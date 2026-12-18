@@ -252,6 +252,10 @@ h3{font-size:1.45rem}
   .section{padding:72px 0}.footer-grid{grid-template-columns:1fr}.footer-bottom{flex-direction:column}
   .product-hero{padding-top:56px}.nexus-shell{padding:20px}.product-actions .btn{width:100%}
 }
+
+/* Keep the roadmap accessible on narrow screens. */
+.nav-links .roadmap-link[aria-current="page"]{color:var(--hot-cyan,var(--cyan-soft,var(--cyan,#20d7f2)))}
+@media(max-width:1100px){.nav-inner{flex-wrap:wrap;gap:8px;padding:8px 0}.nav-links{flex-wrap:wrap;gap:12px}.nav-links a.roadmap-link:not(.nav-cta){display:inline-block}}
 </style>
 </head>
 <body>
@@ -263,7 +267,7 @@ h3{font-size:1.45rem}
       <span>Ember<em>Forge</em></span>
     </a>
     <div class="nav-links">
-      <a href="/#products">Projects</a>
+      <a href="/#products">Projects</a><a class="roadmap-link" href="/roadmap.html">2027 Roadmap</a>
       <a href="/#why">How we build</a>
       <a href="/creator.html">Meet the Creator</a>
       <a href="/support.html">Support</a><a href="/downloads.html">Downloads</a><a href="/changelog.html">Changelog</a>
@@ -272,7 +276,7 @@ h3{font-size:1.45rem}
   </div>
 </nav>
 
-<main><section class="product-hero"><div class="shell"><div class="product-kicker">EmberForge HQ</div><h1>EmberForge Portal</h1><p class="lead">A shared web interface for the tools built in the Forge.</p><div class="status-pill"><span class="status-dot"></span>Development frontend · not publicly released</div></div></section><section class="section"><div class="shell"><div class="section-head"><div><div class="eyebrow">From the Forge</div><h2>One place to work.</h2></div><p>Portal is intended to bring product management together without replacing Discord.</p></div><div class="feature-grid"><article class="feature-card card"><h3>Ember Vault</h3><p>Read-only integration is the current development direction; public configuration writes are not available.</p></article><article class="feature-card card"><h3>Ember Relay</h3><p>Future team availability and coordination views.</p></article><article class="feature-card card"><h3>Ember Nexus</h3><p>Future cluster monitoring and management views.</p></article><article class="feature-card card"><h3>Access and accountability</h3><p>Planned Discord authentication, community isolation and permission-checked actions.</p></article></div></div></section></main>
+<main><section class="product-hero"><div class="shell"><div class="product-kicker">EmberForge HQ</div><h1>EmberForge Portal</h1><p class="lead">A shared web interface for the tools built in the Forge.</p><div class="status-pill"><span class="status-dot"></span>Development prototype · planned app foundation</div></div></section><section class="section"><div class="shell"><div class="section-head"><div><div class="eyebrow">From the Forge</div><h2>One place to work.</h2></div><p>The Portal is the planned foundation for the EmberForge App: a shared responsive interface for players, community administrators and EmberForge's private team, beginning with Nexus. It is designed to complement, not replace, Discord.</p></div><div class="feature-grid"><article class="feature-card card"><h3>Ember Vault</h3><p>Read-only integration is the current development direction; public configuration writes are not available.</p></article><article class="feature-card card"><h3>Ember Relay</h3><p>Future team availability and coordination views.</p></article><article class="feature-card card"><h3>Ember Nexus</h3><p>Future cluster monitoring and management views.</p></article><article class="feature-card card"><h3>Access and accountability</h3><p>Planned Discord authentication, community isolation and permission-checked actions.</p></article></div></div></section></main>
 
 <footer class="site-footer">
   <div class="shell footer-grid">
@@ -283,7 +287,7 @@ h3{font-size:1.45rem}
     </div>
     <div class="footer-column">
       <h3>Forge</h3>
-      <a href="/#products">Projects</a>
+      <a href="/#products">Projects</a><a href="/roadmap.html">2027 Roadmap</a>
       <a href="/#why">How we build</a>
       <a href="/creator.html">Meet the Creator</a>
     </div>

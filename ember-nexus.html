@@ -252,6 +252,10 @@ h3{font-size:1.45rem}
   .section{padding:72px 0}.footer-grid{grid-template-columns:1fr}.footer-bottom{flex-direction:column}
   .product-hero{padding-top:56px}.nexus-shell{padding:20px}.product-actions .btn{width:100%}
 }
+
+/* Keep the roadmap accessible on narrow screens. */
+.nav-links .roadmap-link[aria-current="page"]{color:var(--hot-cyan,var(--cyan-soft,var(--cyan,#20d7f2)))}
+@media(max-width:1100px){.nav-inner{flex-wrap:wrap;gap:8px;padding:8px 0}.nav-links{flex-wrap:wrap;gap:12px}.nav-links a.roadmap-link:not(.nav-cta){display:inline-block}}
 </style>
 </head>
 <body>
@@ -263,7 +267,7 @@ h3{font-size:1.45rem}
       <span>Ember<em>Forge</em></span>
     </a>
     <div class="nav-links">
-      <a href="/#products">Projects</a>
+      <a href="/#products">Projects</a><a class="roadmap-link" href="/roadmap.html">2027 Roadmap</a>
       <a href="/#why">How we build</a>
       <a href="/creator.html">Meet the Creator</a>
       <a href="/support.html">Support</a><a href="/downloads.html">Downloads</a><a href="/changelog.html">Changelog</a>
@@ -278,11 +282,12 @@ h3{font-size:1.45rem}
     <div>
       <div class="product-kicker">EmberForge Product 02</div>
       <h1>Meet <span>Ember Nexus.</span></h1>
-      <p class="lead">The connection layer around your game community. Nexus begins with ARK, linking servers and Discord through secure cross-chat infrastructure before expanding into monitoring, automation, safe remote controls, and community insights.</p>
-      <div class="status-pill"><span class="status-dot"></span>Foundation established · mod-free feasibility testing planned</div>
+      <p class="lead">Our flagship development project for 2027. Nexus starts with ARK server connectivity, monitoring and cross-chat with Discord. Automation, safe remote controls and community insights remain planned for later development.</p>
+      <div class="status-pill"><span class="status-dot"></span>2027 flagship · pre-production · mod-free testing planned</div>
       <div class="product-actions">
         <a class="btn primary" href="#plans">Explore Nexus ARK</a>
         <a class="btn secondary" href="#architecture">How it works</a>
+        <a class="btn secondary" href="/roadmap.html">2027 Roadmap</a>
       </div>
     </div>
 
@@ -542,7 +547,7 @@ h3{font-size:1.45rem}
         <div class="eyebrow">Where it stands</div>
         <h2>The foundation exists. Next comes a careful audit and mod-free testing.</h2>
       </div>
-      <p>Nexus is still pre-production, but it is no longer an undefined concept. The first ring of architecture is complete enough to begin MVP sequencing without reopening the entire product every time a new feature appears.</p>
+      <p>Nexus is still pre-production, but it is no longer an undefined concept. The existing architectural foundation guides our MVP: first validate the mod-free connection and monitoring, then cross-chat and controlled community testing. The EmberForge App follows as a shared dashboard for players, administrators and our team.</p>
     </div>
 
     <div class="roadmap">
@@ -550,7 +555,7 @@ h3{font-size:1.45rem}
       <div class="phase"><b>LOCKED</b><div><h3>Core Architecture</h3><p>Core components, Agent ↔ Core protocol, event flow, action lifecycle, storage boundaries, and database shape.</p></div></div>
       <div class="phase"><b>LOCKED</b><div><h3>Security &amp; Reliability</h3><p>Trust boundaries, permissions, entitlement separation, failure recovery, monitoring, incidents, and automation safeguards.</p></div></div>
       <div class="phase"><b>LOCKED</b><div><h3>Interfaces</h3><p>Discord integration and the API/dashboard boundary are designed around one authoritative Nexus Core.</p></div></div>
-      <div class="phase"><b>NEXT</b><div><h3>MVP Sequencing</h3><p>Audit existing code and schema, then test RCON chat, player lists, logging and connectivity on isolated ASA servers.</p></div></div>
+      <div class="phase"><b>NEXT</b><div><h3>MVP Sequencing</h3><p>Audit existing code and schema, then validate RCON connectivity, server status, player lists and supported chat/logging on isolated ASA servers before deploying to approved live environments.</p></div></div>
       <div class="phase"><b>LATER</b><div><h3>Beyond ARK</h3><p>ARK is the first game adapter. Additional games and the optional Agent follow after the core proves itself.</p></div></div>
     </div>
 
@@ -562,9 +567,10 @@ h3{font-size:1.45rem}
   <div class="shell">
     <div class="eyebrow">One brick at a time</div>
     <h2>Connect the cluster. Build outward from there.</h2>
-    <p class="lead">Nexus ARK starts with the job communities need first: dependable cross-chat. Everything else is being built around that connection instead of piled on top of it all at once.</p>
+    <p class="lead">Nexus ARK starts with reliable server connectivity, monitoring and cross-chat. We're testing these foundations before building outward into more advanced tools.</p>
     <div class="product-actions">
       <a class="btn primary" href="https://discord.gg/WRv4fGv2PG">Follow Nexus progress</a>
+      <a class="btn secondary" href="/roadmap.html">See the 2027 Roadmap</a>
       <a class="btn secondary" href="/">Back to EmberForge</a>
     </div>
   </div>
@@ -580,7 +586,7 @@ h3{font-size:1.45rem}
     </div>
     <div class="footer-column">
       <h3>Forge</h3>
-      <a href="/#products">Projects</a>
+      <a href="/#products">Projects</a><a href="/roadmap.html">2027 Roadmap</a>
       <a href="/#why">How we build</a>
       <a href="/creator.html">Meet the Creator</a>
     </div>

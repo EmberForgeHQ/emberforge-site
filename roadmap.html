@@ -1,80 +1,501 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Explore EmberForge HQ’s 2027 development roadmap for Ember Nexus and the EmberForge App.">
-  <meta name="theme-color" content="#100d15">
-  <title>2027 Roadmap | EmberForge HQ</title>
-  <style>
-    :root{color-scheme:dark;--bg:#100d15;--surface:#19141e;--surface-2:#201724;--maroon:#66023c;--cyan:#00ffff;--text:#f5f5f5;--muted:#c1b9c8;--line:#3c2a40;--radius:18px}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:var(--cyan);text-decoration:none}a:hover{text-decoration:underline}a:focus-visible{outline:3px solid var(--cyan);outline-offset:4px;border-radius:4px}.wrap{width:min(1120px,calc(100% - 48px));margin-inline:auto}.skip{position:absolute;top:-100px;left:12px;background:var(--cyan);color:var(--bg);padding:12px;z-index:5}.skip:focus{top:12px}
-    header{border-bottom:1px solid var(--line);background:#110e16}.nav{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:20px 0}.brand{font-weight:750;letter-spacing:-.035em;font-size:1.2rem;color:var(--text);white-space:nowrap}.brand span{color:var(--cyan)}nav{display:flex;flex-wrap:wrap;gap:12px 22px}nav a{color:var(--muted);font-size:.9rem;font-weight:600}nav a[aria-current=page]{color:var(--cyan)}
-    .hero{background:radial-gradient(ellipse at 86% 10%,#66023c60,transparent 62%),linear-gradient(140deg,#17111c,#100d15 70%);padding:78px 0 66px;border-bottom:1px solid var(--line)}.hero h1{font-size:clamp(2.55rem,6vw,5rem);line-height:1.04;letter-spacing:-.06em;margin:0 0 20px;max-width:850px}.hero h1 span{color:var(--cyan)}.hero p{max-width:720px;font-size:clamp(1.05rem,2vw,1.25rem);color:var(--muted);margin:0 0 28px}.hero .buttons{display:flex;flex-wrap:wrap;gap:12px}.button{display:inline-block;border-radius:10px;padding:11px 19px;font-weight:750;line-height:1.4}.button.primary{background:var(--cyan);color:#100d15}.button.secondary{border:1px solid #925578;color:var(--text);background:#66023c30}.button:hover{filter:brightness(1.12);text-decoration:none}
-    .section{padding:55px 0}.section+.section{border-top:1px solid var(--line)}h2{font-size:clamp(1.7rem,3vw,2.3rem);line-height:1.2;letter-spacing:-.035em;margin:0 0 12px}.intro{color:var(--muted);max-width:790px;margin:0 0 28px}.focus{display:grid;grid-template-columns:1.35fr 1fr;gap:16px}.focus-main,.product-list,.quarter{border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);padding:25px}.focus-main{border-color:#925578;background:linear-gradient(155deg,#291322,#19141e 70%)}.focus-main h3{font-size:1.65rem;margin:8px 0 6px;line-height:1.3}.label{color:var(--cyan);font-size:.8rem;text-transform:uppercase;font-weight:750;letter-spacing:.08em}.focus-main p{color:var(--muted);margin:0 0 15px}.product-list{display:flex;flex-direction:column;justify-content:center;gap:12px}.product{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}.product+.product{padding-top:12px;border-top:1px solid var(--line)}.product strong{font-weight:650}.product span{font-size:.86rem;color:var(--muted)}
-    .quarters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;list-style:none;padding:0;margin:0}.quarter{position:relative;overflow:hidden;border-top:3px solid #925578}.quarter:first-child{border-top-color:var(--cyan)}.quarter h3{font-size:1.5rem;line-height:1.25;letter-spacing:-.025em;margin:14px 0 8px}.quarter p{color:var(--muted);margin:0 0 13px}.quarter ul{margin:0;padding-left:21px}.quarter li+li{margin-top:6px}.note{color:var(--muted);font-size:.93rem;margin:22px 0 0}.invite{display:flex;align-items:center;justify-content:space-between;gap:26px;background:linear-gradient(130deg,#66023c55,#19141e 75%);padding:30px;border:1px solid #925578;border-radius:var(--radius)}.invite h2{margin-bottom:8px}.invite p{margin:0;color:var(--muted);max-width:720px}.invite .button{white-space:nowrap}footer{border-top:1px solid var(--line);padding:23px 0;font-size:.85rem;color:var(--muted)}.foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-    @media(max-width:700px){.wrap{width:min(100% - 32px,1120px)}.nav{flex-direction:column;align-items:flex-start;gap:12px;padding:16px 0}.hero{padding:52px 0 42px}.section{padding:40px 0}.focus,.quarters{grid-template-columns:1fr}.focus-main,.product-list,.quarter,.invite{padding:21px}.invite{align-items:flex-start;flex-direction:column}.hero h1{font-size:clamp(2.5rem,11vw,4rem)}}
-    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0c1218">
+<meta name="description" content="The EmberForge HQ 2027 development roadmap: Ember Nexus, ARK monitoring and cross-chat, and the EmberForge App.">
+<title>2027 Roadmap | EmberForge HQ</title>
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+    :root {
+      --coal:#0c1218;
+      --coal-2:#111820;
+      --steel:#18232d;
+      --steel-2:#202f3b;
+      --ash:#94a3b3;
+      --white-heat:#f2fbff;
+      --cyan:#20d7f2;
+      --hot-cyan:#90f6ff;
+      --vault:#18bfcf;
+      --vault-soft:#7bdde5;
+      --nexus:#8367ff;
+      --nexus-soft:#b0a2ff;
+      --line:rgba(144,246,255,.16);
+      --line-strong:rgba(144,246,255,.30);
+      --shadow:0 20px 60px rgba(0,0,0,.28);
+      --max:1160px;
+    }
+
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;min-height:100vh;color:var(--white-heat);
+      background:
+        radial-gradient(circle at 12% 0%,rgba(32,215,242,.12),transparent 28rem),
+        radial-gradient(circle at 92% 18%,rgba(131,103,255,.07),transparent 24rem),
+        linear-gradient(180deg,#0b1117 0%,#0c1218 52%,#0a0f14 100%);
+      font-family:"Manrope",Inter,ui-sans-serif,system-ui,sans-serif;
+      line-height:1.6;overflow-x:hidden
+    }
+    body::before{
+      content:"";position:fixed;inset:0;pointer-events:none;opacity:.16;
+      background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 140 140' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.92' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.06'/%3E%3C/svg%3E");
+      mix-blend-mode:soft-light;z-index:999
+    }
+
+    a{color:inherit}.shell{width:min(var(--max),calc(100% - 40px));margin:0 auto}
+    section{padding:100px 0}
+
+    .site-nav{
+      position:sticky;top:0;z-index:50;backdrop-filter:blur(18px);
+      background:rgba(10,15,20,.78);border-bottom:1px solid rgba(255,255,255,.06)
+    }
+    .nav-inner{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:inline-flex;align-items:center;gap:13px;text-decoration:none;font-weight:800;letter-spacing:.01em}
+    .brand-mark{width:46px;height:46px;display:grid;place-items:center;flex-shrink:0}
+    .brand-mark img{width:100%;height:100%;object-fit:contain;display:block;filter:drop-shadow(0 0 12px rgba(32,215,242,.16))}
+    .brand em{font-style:normal;color:var(--cyan)}
+    .nav-links{display:flex;align-items:center;gap:28px}
+    .nav-links a{text-decoration:none;color:#cbd7df;font-size:.94rem;font-weight:700}
+    .nav-links a:hover{color:var(--hot-cyan)}
+
+    .nav-cta,.btn{
+      display:inline-flex;align-items:center;justify-content:center;gap:10px;
+      min-height:46px;padding:0 20px;text-decoration:none;font-weight:800;
+      border:1px solid transparent;position:relative;overflow:hidden;
+      clip-path:polygon(0 0,100% 0,100% calc(100% - 9px),calc(100% - 9px) 100%,0 100%);
+      transition:.18s ease
+    }
+    .nav-cta::after,.btn::after{
+      content:"";position:absolute;right:8px;bottom:7px;width:13px;height:2px;
+      background:currentColor;opacity:.34;transform:rotate(-45deg)
+    }
+    .nav-cta,.btn.primary{
+      color:#051217;background:linear-gradient(135deg,var(--hot-cyan),var(--cyan));
+      box-shadow:0 10px 28px rgba(32,215,242,.16)
+    }
+    .nav-cta:hover,.btn.primary:hover{transform:translateY(-2px);box-shadow:0 16px 36px rgba(32,215,242,.23)}
+    .btn.secondary{color:#d9e6ed;border-color:rgba(255,255,255,.12);background:rgba(255,255,255,.035)}
+    .btn.secondary:hover{border-color:var(--line-strong);background:rgba(32,215,242,.055);transform:translateY(-2px)}
+    .btn.nexus-btn{color:#f5f2ff;border-color:rgba(176,162,255,.22);background:rgba(131,103,255,.09)}
+    .btn.nexus-btn:hover{border-color:rgba(176,162,255,.50);background:rgba(131,103,255,.16)}
+
+    .eyebrow{
+      display:inline-flex;align-items:center;gap:10px;color:var(--hot-cyan);
+      font-size:.78rem;letter-spacing:.19em;text-transform:uppercase;font-weight:850
+    }
+    .eyebrow::before{content:"";width:24px;height:1px;background:var(--cyan);box-shadow:0 0 12px rgba(32,215,242,.6)}
+
+    h1,h2,h3{font-family:"Fraunces",Georgia,serif;margin:0;line-height:1.04;letter-spacing:-.045em}
+    h1{font-size:clamp(3.2rem,5.35vw,5.45rem);max-width:760px}
+    h2{font-size:clamp(2.4rem,4vw,4.2rem)}
+    h3{font-size:1.35rem}
+
+    .hero{
+      min-height:610px;display:grid;grid-template-columns:1.08fr .92fr;
+      align-items:center;gap:38px;padding:62px 0 82px
+    }
+    .hero h1{margin-top:16px;text-wrap:balance}
+    .hero h1 .accent{color:var(--cyan);text-shadow:0 0 28px rgba(32,215,242,.13)}
+    .hero-copy{max-width:580px;margin:22px 0 0;color:#aebdca;font-size:1.08rem}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+    .microcopy{margin-top:18px;color:#728391;font-size:.88rem}
+
+    .forge-visual{position:relative;min-height:410px;display:grid;place-items:center end;transform:translate(26px,18px)}
+    .forge-visual::before{
+      content:"";position:absolute;width:390px;height:390px;border-radius:50%;
+      background:radial-gradient(circle,rgba(32,215,242,.11),rgba(32,215,242,.035) 36%,transparent 68%);
+      filter:blur(10px)
+    }
+    .forge-visual::after{
+      content:"";position:absolute;right:2%;top:11%;width:250px;height:170px;opacity:.5;
+      background:
+        linear-gradient(90deg,rgba(32,215,242,.34) 0 1px,transparent 1px) 0 0/42px 42px,
+        linear-gradient(rgba(32,215,242,.18) 0 1px,transparent 1px) 0 0/42px 42px;
+      mask-image:linear-gradient(135deg,transparent 5%,#000 38%,transparent 82%)
+    }
+    .forge-card{
+      width:min(100%,455px);min-height:330px;position:relative;z-index:1;
+      padding:32px 34px 76px;background:linear-gradient(145deg,rgba(31,45,56,.94),rgba(15,23,30,.97));
+      clip-path:polygon(0 0,calc(100% - 42px) 0,100% 42px,100% calc(100% - 34px),calc(100% - 34px) 100%,0 100%);
+      border:1px solid rgba(144,246,255,.19);box-shadow:var(--shadow),inset 0 1px 0 rgba(255,255,255,.04);
+      transform:rotate(-.65deg)
+    }
+    .forge-card::after{
+      content:"";position:absolute;top:0;right:41px;width:76px;height:2px;
+      background:linear-gradient(90deg,transparent,var(--cyan));box-shadow:0 0 14px rgba(32,215,242,.48)
+    }
+    .spark-line{width:68px;height:3px;background:var(--cyan);box-shadow:0 0 18px rgba(32,215,242,.65);margin-bottom:24px}
+    .forge-card .mini{color:#7f919d;text-transform:uppercase;font-size:.72rem;letter-spacing:.18em;font-weight:850}
+    .forge-card strong{display:block;margin:12px 0 10px;font-size:clamp(2rem,3.6vw,3.15rem);line-height:1.08;letter-spacing:-.045em}
+    .forge-card p{margin:0;color:#a8b7c3;max-width:360px;font-size:.98rem}
+    .forge-seam{
+      position:absolute;left:34px;right:62px;bottom:57px;height:1px;
+      background:linear-gradient(90deg,rgba(144,246,255,.05),rgba(144,246,255,.22),rgba(144,246,255,.03))
+    }
+    .build-chip{
+      position:absolute;right:0;bottom:0;display:flex;align-items:center;gap:10px;
+      min-height:46px;padding:0 18px 0 16px;background:#0b141a;
+      border-top:1px solid rgba(144,246,255,.26);border-left:1px solid rgba(144,246,255,.26);
+      color:#d7e5ec;font-size:.82rem;font-weight:750;
+      clip-path:polygon(15px 0,100% 0,100% 100%,0 100%,0 15px)
+    }
+    .build-chip i{width:8px;height:8px;border-radius:50%;background:var(--cyan);box-shadow:0 0 12px var(--cyan)}
+
+    .section-head{
+      display:grid;grid-template-columns:.82fr 1.18fr;gap:76px;
+      align-items:end;margin-bottom:50px
+    }
+    .section-head p{margin:0;color:#9dafbc;max-width:680px;font-size:1.06rem}
+
+    .products-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+    .product-card{
+      min-height:590px;position:relative;padding:42px;overflow:hidden;
+      border:1px solid rgba(255,255,255,.07);
+      clip-path:polygon(0 0,calc(100% - 28px) 0,100% 28px,100% 100%,0 100%);
+      box-shadow:inset 0 1px 0 rgba(255,255,255,.025)
+    }
+    .product-card::after{
+      content:"";position:absolute;left:34px;top:0;width:92px;height:2px
+    }
+    .product-card.vault{
+      background:
+        radial-gradient(circle at 84% 12%,rgba(24,191,207,.13),transparent 20rem),
+        linear-gradient(145deg,#111b23,#0e161d)
+    }
+    .product-card.vault::after{background:linear-gradient(90deg,var(--vault),transparent)}
+    .product-card.nexus{
+      background:
+        radial-gradient(circle at 88% 12%,rgba(131,103,255,.18),transparent 21rem),
+        radial-gradient(circle at 12% 88%,rgba(32,215,242,.07),transparent 18rem),
+        linear-gradient(145deg,#121722,#0d121a)
+    }
+    .product-card.nexus::after{background:linear-gradient(90deg,var(--nexus),var(--cyan),transparent)}
+    .product-card.relay{
+      background:
+        radial-gradient(circle at 88% 12%,rgba(102,2,60,.34),transparent 20rem),
+        radial-gradient(circle at 12% 88%,rgba(0,255,255,.07),transparent 18rem),
+        linear-gradient(145deg,#17121a,#0e151a)
+    }
+    .product-card.relay::after{background:linear-gradient(90deg,#66023c,#00ffff,transparent)}
+    .product-kicker{
+      font-size:.76rem;font-weight:850;text-transform:uppercase;letter-spacing:.18em
+    }
+    .vault .product-kicker{color:var(--vault-soft)}
+    .nexus .product-kicker{color:var(--nexus-soft)}
+    .relay .product-kicker{color:#8ffcff}
+    .product-name{font-size:clamp(3rem,4.3vw,4.7rem);margin-top:12px}
+    .product-desc{color:#a8b8c4;margin:18px 0 24px;font-size:1.03rem}
+    .status-pill{
+      display:inline-flex;align-items:center;gap:8px;padding:7px 10px;margin-bottom:22px;
+      border:1px solid rgba(255,255,255,.09);font-size:.76rem;font-weight:800
+    }
+    .status-pill i{width:7px;height:7px;border-radius:50%}
+    .vault .status-pill{color:#bfeef2;background:rgba(24,191,207,.055);border-color:rgba(123,221,229,.15)}
+    .vault .status-pill i{background:var(--vault);box-shadow:0 0 9px var(--vault)}
+    .nexus .status-pill{color:#d9d2ff;background:rgba(131,103,255,.075);border-color:rgba(176,162,255,.16)}
+    .nexus .status-pill i{background:var(--nexus-soft);box-shadow:0 0 9px var(--nexus)}
+    .relay .status-pill{color:#d9fbfb;background:rgba(102,2,60,.13);border-color:rgba(0,255,255,.16)}
+    .relay .status-pill i{background:#00ffff;box-shadow:0 0 9px #00ffff}
+    .tag-row{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+    .tag{
+      padding:7px 10px;border-radius:999px;border:1px solid rgba(255,255,255,.08);
+      background:rgba(255,255,255,.025);color:#b9c6cf;font-size:.77rem
+    }
+    .vault .tag{border-color:rgba(123,221,229,.15);color:#bfeef2;background:rgba(24,191,207,.045)}
+    .nexus .tag{border-color:rgba(176,162,255,.15);color:#d6d0ff;background:rgba(131,103,255,.045)}
+    .relay .tag{border-color:rgba(0,255,255,.15);color:#bffeff;background:rgba(102,2,60,.11)}
+    .btn.relay-btn{color:#eaffff;border-color:rgba(0,255,255,.23);background:linear-gradient(135deg,rgba(102,2,60,.50),rgba(0,255,255,.08))}
+    .btn.relay-btn:hover{border-color:rgba(0,255,255,.55);background:linear-gradient(135deg,rgba(102,2,60,.68),rgba(0,255,255,.13));transform:translateY(-2px)}
+
+    .relay-board{position:absolute;inset:0;padding:16px;border:1px solid rgba(0,255,255,.16);background:rgba(6,12,16,.52)}
+    .relay-board-top{display:flex;justify-content:space-between;gap:10px;padding-bottom:10px;border-bottom:1px solid rgba(0,255,255,.09);font-size:.75rem;color:#8da1aa}
+    .relay-rows{display:grid;gap:8px;margin-top:12px}
+    .relay-row{display:grid;grid-template-columns:1fr 1.4fr;gap:10px;align-items:center;font-size:.72rem}
+    .relay-row b{color:#dcebef}
+    .relay-slots{display:flex;gap:4px}
+    .relay-slot{height:9px;flex:1;border:1px solid rgba(255,255,255,.07);background:rgba(255,255,255,.025)}
+    .relay-slot.on{background:linear-gradient(90deg,rgba(102,2,60,.7),rgba(0,255,255,.45));border-color:rgba(0,255,255,.22)}
+
+    .product-visual{height:180px;margin-top:26px;position:relative}
+    .vault-panel{
+      position:absolute;inset:0;padding:18px;border:1px solid rgba(123,221,229,.16);
+      background:rgba(5,13,18,.5);clip-path:polygon(0 0,100% 0,100% calc(100% - 18px),calc(100% - 18px) 100%,0 100%)
+    }
+    .vault-panel-top{display:flex;justify-content:space-between;gap:12px;padding-bottom:12px;border-bottom:1px solid rgba(123,221,229,.08);font-size:.77rem;color:#8ba0ad}
+    .vault-balance{margin-top:16px;padding:16px;border:1px solid rgba(123,221,229,.10);background:rgba(24,191,207,.055)}
+    .vault-balance small{display:block;color:#78909d;text-transform:uppercase;letter-spacing:.12em;font-weight:800}
+    .vault-balance strong{display:block;font-family:"Manrope",sans-serif;margin-top:4px;font-size:1.75rem}
+    .vault-balance em{font-style:normal;color:var(--vault-soft)}
+
+    .network{position:absolute;inset:0}
+    .core{
+      position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
+      width:86px;height:86px;border-radius:50%;display:grid;place-items:center;text-align:center;
+      border:1px solid rgba(32,215,242,.38);
+      background:radial-gradient(circle,rgba(32,215,242,.14),rgba(131,103,255,.12) 50%,rgba(9,13,20,.94) 74%);
+      box-shadow:0 0 30px rgba(32,215,242,.09),0 0 70px rgba(131,103,255,.10);
+      font-size:.75rem;font-weight:800
+    }
+    .node{
+      position:absolute;padding:8px 11px;min-width:78px;text-align:center;
+      font-size:.69rem;font-weight:800;border:1px solid rgba(255,255,255,.08);
+      background:rgba(10,14,22,.82)
+    }
+    .node::after{content:"";position:absolute;height:1px;background:linear-gradient(90deg,rgba(131,103,255,.55),rgba(32,215,242,.55))}
+    .n1{top:6px;left:6px}.n1::after{width:72px;left:100%;top:50%;transform:rotate(25deg);transform-origin:left}
+    .n2{top:6px;right:6px}.n2::after{width:72px;right:100%;top:50%;transform:rotate(-25deg);transform-origin:right}
+    .n3{bottom:6px;left:6px}.n3::after{width:74px;left:100%;top:50%;transform:rotate(-25deg);transform-origin:left}
+    .n4{bottom:6px;right:6px}.n4::after{width:74px;right:100%;top:50%;transform:rotate(25deg);transform-origin:right}
+    .n5{top:50%;left:0;transform:translateY(-50%)}.n5::after{width:62px;left:100%;top:50%}
+    .n6{top:50%;right:0;transform:translateY(-50%)}.n6::after{width:62px;right:100%;top:50%}
+
+    .why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .principle{
+      min-height:260px;padding:30px;position:relative;
+      background:linear-gradient(145deg,rgba(31,45,56,.72),rgba(15,23,30,.86));
+      border:1px solid rgba(255,255,255,.07);
+      clip-path:polygon(0 0,100% 0,100% calc(100% - 18px),calc(100% - 18px) 100%,0 100%)
+    }
+    .principle::before{
+      content:"";position:absolute;left:28px;top:0;width:52px;height:1px;
+      background:linear-gradient(90deg,var(--cyan),transparent);opacity:.55
+    }
+    .principle .num{color:var(--cyan);font-weight:850;font-size:.8rem;letter-spacing:.12em}
+    .principle h3{font-family:"Manrope",sans-serif;margin:58px 0 14px;letter-spacing:-.025em}
+    .principle p{margin:0;color:#91a3b0}
+
+    .origin{display:grid;grid-template-columns:1.1fr .9fr;gap:70px;align-items:center}
+    .origin-copy p{color:#a1b1bd;font-size:1.08rem}
+    .quote-card{
+      padding:46px;position:relative;background:#101820;border:1px solid rgba(144,246,255,.14);
+      clip-path:polygon(0 0,100% 0,100% calc(100% - 26px),calc(100% - 26px) 100%,0 100%);
+      box-shadow:var(--shadow)
+    }
+    .quote-card::before{content:"“";position:absolute;top:12px;right:28px;color:rgba(32,215,242,.14);font-size:7rem;font-weight:900;line-height:1}
+    .quote-card blockquote{margin:0;font-family:"Fraunces",Georgia,serif;font-size:clamp(1.8rem,3vw,3rem);font-weight:800;letter-spacing:-.04em;line-height:1.15}
+    .quote-card footer{margin-top:24px;color:#718491}
+
+    .behind{
+      padding:42px;display:grid;grid-template-columns:1.3fr .7fr;gap:40px;align-items:center;position:relative;
+      background:linear-gradient(120deg,rgba(32,215,242,.085),rgba(131,103,255,.035) 60%,rgba(255,255,255,.018));
+      border:1px solid rgba(144,246,255,.13);
+      clip-path:polygon(0 0,100% 0,100% calc(100% - 24px),calc(100% - 24px) 100%,0 100%)
+    }
+    .behind p{color:#9caeba;margin:14px 0 0;max-width:700px}
+    .behind .btn{justify-self:end}
+
+    .site-footer{
+      border-top:1px solid rgba(137,189,205,.12);padding:58px 0 26px;
+      background:linear-gradient(180deg,rgba(15,23,29,.75),rgba(10,15,20,.95))
+    }
+    .footer-grid{display:grid;grid-template-columns:1.7fr repeat(3,.75fr);gap:42px;align-items:start}
+    .footer-brand p{max-width:460px;color:#93a7b5;margin:14px 0 0}
+    .footer-small{font-size:.9rem;color:#6f818d!important}
+    .footer-column{display:grid;gap:10px;align-content:start}
+    .footer-column h3{
+      font-family:"Manrope",sans-serif;margin:0 0 4px;font-size:.78rem;letter-spacing:.13em;
+      text-transform:uppercase;color:var(--cyan)
+    }
+    .footer-column a,.footer-column span{color:#98aab6;text-decoration:none;font-size:.94rem}
+    .footer-column a:hover{color:var(--white-heat)}
+    .footer-bottom{
+      display:flex;justify-content:space-between;gap:20px;border-top:1px solid rgba(137,189,205,.09);
+      margin-top:38px;padding-top:20px;color:#687985;font-size:.86rem
+    }
+
+    .reveal{opacity:0;transform:translateY(14px);transition:opacity .7s ease,transform .7s ease}
+    .reveal.visible{opacity:1;transform:none}
+
+    @media(max-width:900px){
+      .nav-links a:not(.nav-cta){display:none}
+      .hero,.section-head,.origin,.behind{grid-template-columns:1fr}
+      .products-grid{grid-template-columns:1fr}
+      .hero{gap:30px;padding-top:48px}
+      .forge-visual{min-height:360px;place-items:center;transform:none}
+      .forge-card{transform:none}
+      .section-head{gap:20px}
+      .why-grid{grid-template-columns:1fr}
+      .behind .btn{justify-self:start}
+      .footer-grid{grid-template-columns:1fr 1fr}
+    }
+    @media(max-width:620px){
+      .shell{width:min(100% - 26px,var(--max))}
+      .nav-inner{min-height:66px}.brand-mark{width:42px;height:42px}.nav-cta{display:none}
+      .hero{min-height:auto;padding-bottom:72px}
+      .hero-actions .btn{width:100%}
+      section{padding:76px 0}
+      .forge-card{padding:26px;min-height:330px}
+      .product-card{padding:26px;min-height:auto}
+      .product-visual{height:200px}
+      .node::after{display:none}
+      .quote-card{padding:34px 26px}
+      .behind{padding:28px}
+      .footer-grid{grid-template-columns:1fr}
+      .footer-bottom{flex-direction:column}
+    }
+    @media(prefers-reduced-motion:reduce){
+      *{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important}
+      .reveal{opacity:1;transform:none}
+    }
+  
+    /* Homepage refresh: preserve the Forge visual language. */
+    .hero{grid-template-columns:1.15fr .85fr;min-height:540px;padding:52px 0 64px}
+    .hero h1{font-size:clamp(2.8rem,4.65vw,4.7rem);text-wrap:initial}
+    .nav-links a.nav-cta,.nav-links a.nav-cta:hover{color:#051217}
+    .forge-visual{transform:none;min-width:0}
+    .platform-section{padding-top:28px}
+    .platform-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+    .platform-grid .product-card{min-height:0;display:flex;flex-direction:column;align-items:flex-start}
+    .platform-grid .product-name{font-size:clamp(2rem,3.5vw,3.4rem);margin-bottom:14px}
+    .platform-grid .btn{margin-top:auto}
+    .products-grid .product-name{font-size:clamp(2rem,3vw,3.2rem);margin-bottom:12px}
+    a:focus-visible{outline:2px solid #00ffff;outline-offset:4px}
+    @media(max-width:900px){.hero{grid-template-columns:1fr;min-height:0}.platform-grid{grid-template-columns:1fr}.nav-inner{flex-wrap:wrap;gap:8px;padding:8px 0}.nav-links{flex-wrap:wrap;gap:12px}.nav-links a:not(.nav-cta){display:inline-block}.nav-links .nav-cta{display:none}}
+    @media(max-width:620px){.hero h1{font-size:clamp(2.5rem,10vw,3.5rem)}.nav-links a{font-size:.82rem}.forge-visual{min-height:0}.hero{padding:40px 0 60px}}
+  
+/* Keep the roadmap accessible on narrow screens. */
+.nav-links .roadmap-link[aria-current="page"]{color:var(--hot-cyan,var(--cyan-soft,var(--cyan,#20d7f2)))}
+@media(max-width:1100px){.nav-inner{flex-wrap:wrap;gap:8px;padding:8px 0}.nav-links{flex-wrap:wrap;gap:12px}.nav-links a.roadmap-link:not(.nav-cta){display:inline-block}}
+
+    /* Roadmap-specific layout, using the same Forge palette and typography. */
+    .roadmap-hero{padding:84px 0 68px;border-bottom:1px solid var(--line)}
+    .roadmap-hero h1{font-family:Fraunces,Georgia,serif;font-weight:800;font-size:clamp(3rem,6vw,5.1rem);letter-spacing:-.06em;line-height:1.05;max-width:900px;margin:12px 0 20px}
+    .roadmap-hero h1 span{color:var(--cyan)}
+    .roadmap-hero .lead{max-width:740px;color:#cbd7df;font-size:1.12rem;margin:0 0 26px}
+    .roadmap-section{padding:64px 0}
+    .roadmap-section+.roadmap-section{border-top:1px solid var(--line)}
+    .roadmap-section h2{font-family:Fraunces,Georgia,serif;font-size:clamp(2rem,3.7vw,3rem);line-height:1.15;letter-spacing:-.035em;margin:0 0 12px}
+    .roadmap-section .lead{max-width:740px;color:#cbd7df;margin:0 0 28px}
+    .roadmap-focus,.roadmap-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+    .roadmap-focus{grid-template-columns:1.35fr 1fr}
+    .roadmap-focus article,.roadmap-list,.quarter-card{min-width:0;border:1px solid var(--line);background:linear-gradient(155deg,rgba(32,47,59,.7),rgba(12,18,24,.9));padding:28px;position:relative;clip-path:polygon(0 0,100% 0,100% calc(100% - 13px),calc(100% - 13px) 100%,0 100%)}
+    .roadmap-focus article,.quarter-card:first-child{border-top:2px solid var(--cyan)}
+    .roadmap-focus article{background:radial-gradient(circle at top right,rgba(131,103,255,.17),transparent 70%),linear-gradient(155deg,var(--steel),var(--coal-2))}
+    .roadmap-focus h3,.quarter-card h3{font-family:Fraunces,Georgia,serif;font-size:1.65rem;line-height:1.2;margin:12px 0 10px;letter-spacing:-.025em}
+    .roadmap-focus p,.quarter-card p{color:#cbd7df;line-height:1.7;margin:0 0 15px}
+    .roadmap-focus .text-link{color:var(--hot-cyan);font-weight:800;text-decoration:none}
+    .roadmap-focus .text-link:hover{text-decoration:underline}
+    .roadmap-list{display:flex;justify-content:center;flex-direction:column;gap:14px}
+    .roadmap-product{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:6px 15px}
+    .roadmap-product+.roadmap-product{border-top:1px solid var(--line);padding-top:14px}
+    .roadmap-product span{color:#c1cbd5;font-size:.9rem}
+    .roadmap-grid{list-style:none;padding:0;margin:0}
+    .quarter-card .quarter-label{color:var(--hot-cyan);font-size:.8rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+    .quarter-card ul{margin:0;padding-left:20px;color:var(--white-heat)}
+    .quarter-card ul li+li{margin-top:5px}
+    .roadmap-note{color:#c1cbd5;font-size:.91rem;margin:23px 0 0;max-width:850px}
+    .roadmap-invite{display:flex;align-items:center;justify-content:space-between;gap:28px;padding:34px;border:1px solid var(--line-strong);background:linear-gradient(135deg,rgba(32,215,242,.08),rgba(131,103,255,.09),var(--coal-2));clip-path:polygon(0 0,100% 0,100% calc(100% - 13px),calc(100% - 13px) 100%,0 100%)}
+    .roadmap-invite h2{margin-bottom:8px}.roadmap-invite p{margin:0;color:#cbd7df;max-width:720px}.roadmap-invite .btn{flex-shrink:0}
+    .skip-link{position:fixed;top:-80px;left:12px;background:var(--cyan);color:var(--coal);padding:10px 16px;z-index:1000;font-weight:800}.skip-link:focus{top:12px}
+    @media(max-width:720px){.roadmap-hero{padding:48px 0 42px}.roadmap-section{padding:42px 0}.roadmap-focus,.roadmap-grid{grid-template-columns:1fr}.roadmap-focus article,.roadmap-list,.quarter-card,.roadmap-invite{padding:22px}.roadmap-invite{align-items:flex-start;flex-direction:column}.roadmap-hero .btn{width:100%}}
+    #roadmap{scroll-margin-top:135px}
   </style>
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
-  <header>
-    <div class="wrap nav">
-      <a class="brand" href="index.html">EmberForge <span>HQ</span></a>
-      <nav aria-label="Main navigation">
-        <a href="index.html">Home</a>
-        <a href="ember-vault.html">Ember Vault</a>
-        <a href="ember-nexus.html">Ember Nexus</a>
-        <a href="roadmap.html" aria-current="page">Roadmap</a>
-        <a href="support.html">Support</a>
-      </nav>
+<a class="skip-link" href="#main">Skip to content</a>
+<nav class="site-nav">
+    <div class="shell nav-inner">
+      <a class="brand" href="/#top" aria-label="EmberForge home">
+        <span class="brand-mark"><img src="/emberforge-mark.png" alt=""></span>
+        <span>Ember<em>Forge</em></span>
+      </a>
+
+      <div class="nav-links" aria-label="Primary navigation">
+        <a href="/#products">Projects</a><a class="roadmap-link" aria-current="page" href="/roadmap.html">2027 Roadmap</a>
+        <a href="/downloads.html">Downloads</a>
+        <a href="/changelog.html">Changelog</a>
+        <a href="/creator.html">Meet the Creator</a>
+        <a class="nav-cta" href="https://discord.gg/WRv4fGv2PG">Join EmberForge HQ</a>
+      </div>
     </div>
-  </header>
-  <main id="main">
-    <section class="hero">
-      <div class="wrap">
-        <h1>The road ahead<span>.</span><br>2027.</h1>
-        <p>More focused development, useful tools, and better experiences for the people who actually run gaming communities. This year, we're building Ember Nexus and laying the foundation for a connected EmberForge App.</p>
-        <div class="buttons"><a class="button primary" href="#roadmap">Explore the roadmap</a><a class="button secondary" href="ember-nexus.html">Explore Ember Nexus</a></div>
+  </nav>
+<main id="main">
+<section class="roadmap-hero">
+ <div class="shell">
+  <div class="eyebrow">EmberForge · 2027</div>
+  <h1>The road ahead<span>.</span></h1>
+  <p class="lead">More focused development, useful tools, and better experiences for the people who actually run gaming communities. We're building Ember Nexus and laying the foundation for a connected EmberForge App.</p>
+  <div class="hero-actions"><a class="btn primary" href="#roadmap">Explore the roadmap <span aria-hidden="true">→</span></a><a class="btn secondary" href="/ember-nexus.html">Explore Ember Nexus</a></div>
+ </div>
+</section>
+<section class="roadmap-section" aria-labelledby="priorities">
+ <div class="shell">
+  <h2 id="priorities">What we're building.</h2>
+  <p class="lead">One flagship product, with existing tools supported along the way.</p>
+  <div class="roadmap-focus">
+   <article><div class="eyebrow">Primary development focus</div><h3>Ember Nexus</h3><p>A planned ARK server monitoring and cross-chat tool that connects gaming communities, players and administrators through Discord and the EmberForge App.</p><a class="text-link" href="/ember-nexus.html">Learn about Nexus →</a></article>
+   <div class="roadmap-list" aria-label="Other product priorities">
+    <div class="roadmap-product"><strong><a href="/emberforge-portal.html">EmberForge App</a></strong><span>Planned development</span></div>
+    <div class="roadmap-product"><strong><a href="/ember-vault.html">Ember Vault</a></strong><span>Beta &amp; maintenance</span></div>
+    <div class="roadmap-product"><strong><a href="/ember-relay.html">Ember Relay</a></strong><span>Maintenance</span></div>
+   </div>
+  </div>
+ </div>
+</section>
+<section id="roadmap" class="roadmap-section" aria-labelledby="roadmap-title">
+ <div class="shell">
+  <h2 id="roadmap-title">Our 2027 roadmap.</h2>
+  <p class="lead">Four stages, from the Nexus foundation to a wider beta shaped by real community feedback.</p>
+  <ol class="roadmap-grid">
+   <li class="quarter-card"><div class="quarter-label">Q1 · January–March</div><h3>Forge the Foundation</h3><p>Build the core of Ember Nexus and its initial ARK and Discord integrations.</p><ul><li>Game server and cluster registration</li><li>Online/offline status and player counts</li><li>Discord status messages and outage alerts</li></ul></li>
+   <li class="quarter-card"><div class="quarter-label">Q2 · April–June</div><h3>Bring Nexus to Life</h3><p>Connect communities through cross-chat and refine Nexus through real-world testing.</p><ul><li>ARK and Discord cross-chat</li><li>Controlled live testing and feedback</li><li>Reliability, documentation and bug fixes</li></ul></li>
+   <li class="quarter-card"><div class="quarter-label">Q3 · July–September</div><h3>Unite the Forge</h3><p>Develop the EmberForge App as a shared, responsive interface for our tools.</p><ul><li>Player-facing information and server status</li><li>Community administration and monitoring</li><li>Role-based access and private team tools</li></ul></li>
+   <li class="quarter-card"><div class="quarter-label">Q4 · October–December</div><h3>Strengthen &amp; Expand</h3><p>Prepare Nexus and the app for wider testing with communities beyond our initial deployment.</p><ul><li>Improved onboarding and documentation</li><li>External beta testing and feedback</li><li>Product refinements and future planning</li></ul></li>
+  </ol>
+  <p class="roadmap-note">This roadmap describes planned development, not guaranteed release dates. Priorities may change based on testing, community feedback and available development capacity.</p>
+ </div>
+</section>
+<section class="roadmap-section" aria-labelledby="build-with-us">
+ <div class="shell"><div class="roadmap-invite"><div><h2 id="build-with-us">Build with us.</h2><p>Good tools aren't built in isolation. If you manage an ARK community or have ideas about monitoring, cross-chat and community management, we'd love to hear what would make your day a little easier.</p></div><a class="btn primary" href="https://discord.gg/WRv4fGv2PG">Join the community <span aria-hidden="true">→</span></a></div></div>
+</section>
+</main>
+<footer class="site-footer">
+    <div class="shell footer-grid">
+      <div class="footer-brand">
+        <strong>EmberForge</strong>
+        <p>Community tools built by people who actually run communities.</p>
+        <p class="footer-small">Built carefully. Refined constantly. Occasionally argued with.</p>
       </div>
-    </section>
-    <section class="section" aria-labelledby="priorities">
-      <div class="wrap">
-        <h2 id="priorities">What we're building</h2>
-        <p class="intro">We're concentrating on one flagship product while keeping our existing tools supported.</p>
-        <div class="focus">
-          <article class="focus-main">
-            <div class="label">Primary development focus</div>
-            <h3>Ember Nexus</h3>
-            <p>A planned ARK server monitoring and cross-chat tool that connects gaming communities, players and administrators through Discord and the EmberForge App.</p>
-            <a href="ember-nexus.html">Learn about Nexus &rarr;</a>
-          </article>
-          <div class="product-list" aria-label="Other product priorities">
-            <div class="product"><strong>EmberForge App</strong><span>Planned development</span></div>
-            <div class="product"><strong>Ember Vault</strong><span>Beta &amp; maintenance</span></div>
-            <div class="product"><strong>Ember Relay</strong><span>Maintenance</span></div>
-          </div>
-        </div>
+
+      <div class="footer-column">
+        <h3>Forge</h3>
+        <a href="/#products">Projects</a><a href="/roadmap.html">2027 Roadmap</a>
+        <a href="/#why">How we build</a>
+        <a href="/creator.html">Meet the Creator</a>
+        <a href="/#behind">Behind the Forge</a>
       </div>
-    </section>
-    <section id="roadmap" class="section" aria-labelledby="roadmap-title">
-      <div class="wrap">
-        <h2 id="roadmap-title">Our 2027 roadmap</h2>
-        <p class="intro">Four stages, from the first Nexus foundation to a wider beta shaped by real community feedback.</p>
-        <ol class="quarters">
-          <li class="quarter"><div class="label">Q1 &middot; January–March</div><h3>Forge the Foundation</h3><p>Build the core of Ember Nexus and its initial ARK and Discord integrations.</p><ul><li>Game server and cluster registration</li><li>Online/offline status and player counts</li><li>Discord status messages and outage alerts</li></ul></li>
-          <li class="quarter"><div class="label">Q2 &middot; April–June</div><h3>Bring Nexus to Life</h3><p>Connect communities through cross-chat and refine Nexus through real-world testing.</p><ul><li>ARK and Discord cross-chat</li><li>Controlled live testing and feedback</li><li>Reliability, documentation and bug fixes</li></ul></li>
-          <li class="quarter"><div class="label">Q3 &middot; July–September</div><h3>Unite the Forge</h3><p>Develop the EmberForge App as a shared, responsive interface for our tools.</p><ul><li>Player-facing information and server status</li><li>Community administration and monitoring</li><li>Role-based access and private team tools</li></ul></li>
-          <li class="quarter"><div class="label">Q4 &middot; October–December</div><h3>Strengthen &amp; Expand</h3><p>Prepare Nexus and the app for wider testing with communities beyond our initial deployment.</p><ul><li>Improved onboarding and documentation</li><li>External beta testing and feedback</li><li>Product refinements and future planning</li></ul></li>
-        </ol>
-        <p class="note">This roadmap describes planned development, not guaranteed release dates. Priorities may change based on testing, community feedback and available development capacity.</p>
+
+      <div class="footer-column">
+        <h3>Products</h3>
+        <a href="/ember-vault.html">Ember Vault</a>
+        <a href="/ember-nexus.html">Ember Nexus</a>
+        <a href="/ember-relay.html">Ember Relay</a>
+        <a href="/ember-nexus-agent.html">Ember Nexus Agent</a>
+        <a href="/emberforge-portal.html">EmberForge Portal</a>
       </div>
-    </section>
-    <section class="section" aria-labelledby="build-with-us">
-      <div class="wrap invite"><div><h2 id="build-with-us">Build with us.</h2><p>Good tools aren't built in isolation. If you manage an ARK community or have ideas about monitoring, cross-chat and community management, we'd love to hear what would make your day a little easier.</p></div><a class="button primary" href="support.html">Get in touch</a></div>
-    </section>
-  </main>
-  <footer><div class="wrap foot"><span>EmberForge HQ &middot; 2027 Development Roadmap</span><a href="index.html">Back to EmberForge HQ</a></div></footer>
+
+      <div class="footer-column">
+        <h3>Help</h3>
+        <a href="/support.html">Support</a>
+        <a href="/downloads.html">Downloads</a>
+        <a href="/changelog.html">Changelog</a>
+        <a href="/security.html">Security</a>
+        <a href="mailto:support@emberforgehq.com">Contact</a>
+      </div>
+    </div>
+
+    <div class="shell footer-bottom">
+      <span>© <span id="year">2026</span> EmberForge</span>
+      <span>Built in the Forge.</span>
+    </div>
+  </footer>
+<script>
+const yearEl = document.getElementById('year');
+if (yearEl) yearEl.textContent = new Date().getFullYear();
+</script>
 </body>
 </html>
+
