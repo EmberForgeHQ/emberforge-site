@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore EmberForge HQ’s 2027 development roadmap for Ember Nexus and the EmberForge App.">
+  <meta name="theme-color" content="#100d15">
+  <title>2027 Roadmap | EmberForge HQ</title>
+  <style>
+    :root{color-scheme:dark;--bg:#100d15;--surface:#19141e;--surface-2:#201724;--maroon:#66023c;--cyan:#00ffff;--text:#f5f5f5;--muted:#c1b9c8;--line:#3c2a40;--radius:18px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:var(--cyan);text-decoration:none}a:hover{text-decoration:underline}a:focus-visible{outline:3px solid var(--cyan);outline-offset:4px;border-radius:4px}.wrap{width:min(1120px,calc(100% - 48px));margin-inline:auto}.skip{position:absolute;top:-100px;left:12px;background:var(--cyan);color:var(--bg);padding:12px;z-index:5}.skip:focus{top:12px}
+    header{border-bottom:1px solid var(--line);background:#110e16}.nav{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:20px 0}.brand{font-weight:750;letter-spacing:-.035em;font-size:1.2rem;color:var(--text);white-space:nowrap}.brand span{color:var(--cyan)}nav{display:flex;flex-wrap:wrap;gap:12px 22px}nav a{color:var(--muted);font-size:.9rem;font-weight:600}nav a[aria-current=page]{color:var(--cyan)}
+    .hero{background:radial-gradient(ellipse at 86% 10%,#66023c60,transparent 62%),linear-gradient(140deg,#17111c,#100d15 70%);padding:78px 0 66px;border-bottom:1px solid var(--line)}.hero h1{font-size:clamp(2.55rem,6vw,5rem);line-height:1.04;letter-spacing:-.06em;margin:0 0 20px;max-width:850px}.hero h1 span{color:var(--cyan)}.hero p{max-width:720px;font-size:clamp(1.05rem,2vw,1.25rem);color:var(--muted);margin:0 0 28px}.hero .buttons{display:flex;flex-wrap:wrap;gap:12px}.button{display:inline-block;border-radius:10px;padding:11px 19px;font-weight:750;line-height:1.4}.button.primary{background:var(--cyan);color:#100d15}.button.secondary{border:1px solid #925578;color:var(--text);background:#66023c30}.button:hover{filter:brightness(1.12);text-decoration:none}
+    .section{padding:55px 0}.section+.section{border-top:1px solid var(--line)}h2{font-size:clamp(1.7rem,3vw,2.3rem);line-height:1.2;letter-spacing:-.035em;margin:0 0 12px}.intro{color:var(--muted);max-width:790px;margin:0 0 28px}.focus{display:grid;grid-template-columns:1.35fr 1fr;gap:16px}.focus-main,.product-list,.quarter{border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);padding:25px}.focus-main{border-color:#925578;background:linear-gradient(155deg,#291322,#19141e 70%)}.focus-main h3{font-size:1.65rem;margin:8px 0 6px;line-height:1.3}.label{color:var(--cyan);font-size:.8rem;text-transform:uppercase;font-weight:750;letter-spacing:.08em}.focus-main p{color:var(--muted);margin:0 0 15px}.product-list{display:flex;flex-direction:column;justify-content:center;gap:12px}.product{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}.product+.product{padding-top:12px;border-top:1px solid var(--line)}.product strong{font-weight:650}.product span{font-size:.86rem;color:var(--muted)}
+    .quarters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;list-style:none;padding:0;margin:0}.quarter{position:relative;overflow:hidden;border-top:3px solid #925578}.quarter:first-child{border-top-color:var(--cyan)}.quarter h3{font-size:1.5rem;line-height:1.25;letter-spacing:-.025em;margin:14px 0 8px}.quarter p{color:var(--muted);margin:0 0 13px}.quarter ul{margin:0;padding-left:21px}.quarter li+li{margin-top:6px}.note{color:var(--muted);font-size:.93rem;margin:22px 0 0}.invite{display:flex;align-items:center;justify-content:space-between;gap:26px;background:linear-gradient(130deg,#66023c55,#19141e 75%);padding:30px;border:1px solid #925578;border-radius:var(--radius)}.invite h2{margin-bottom:8px}.invite p{margin:0;color:var(--muted);max-width:720px}.invite .button{white-space:nowrap}footer{border-top:1px solid var(--line);padding:23px 0;font-size:.85rem;color:var(--muted)}.foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    @media(max-width:700px){.wrap{width:min(100% - 32px,1120px)}.nav{flex-direction:column;align-items:flex-start;gap:12px;padding:16px 0}.hero{padding:52px 0 42px}.section{padding:40px 0}.focus,.quarters{grid-template-columns:1fr}.focus-main,.product-list,.quarter,.invite{padding:21px}.invite{align-items:flex-start;flex-direction:column}.hero h1{font-size:clamp(2.5rem,11vw,4rem)}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="index.html">EmberForge <span>HQ</span></a>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="ember-vault.html">Ember Vault</a>
+        <a href="ember-nexus.html">Ember Nexus</a>
+        <a href="roadmap.html" aria-current="page">Roadmap</a>
+        <a href="support.html">Support</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero">
+      <div class="wrap">
+        <h1>The road ahead<span>.</span><br>2027.</h1>
+        <p>More focused development, useful tools, and better experiences for the people who actually run gaming communities. This year, we're building Ember Nexus and laying the foundation for a connected EmberForge App.</p>
+        <div class="buttons"><a class="button primary" href="#roadmap">Explore the roadmap</a><a class="button secondary" href="ember-nexus.html">Explore Ember Nexus</a></div>
+      </div>
+    </section>
+    <section class="section" aria-labelledby="priorities">
+      <div class="wrap">
+        <h2 id="priorities">What we're building</h2>
+        <p class="intro">We're concentrating on one flagship product while keeping our existing tools supported.</p>
+        <div class="focus">
+          <article class="focus-main">
+            <div class="label">Primary development focus</div>
+            <h3>Ember Nexus</h3>
+            <p>A planned ARK server monitoring and cross-chat tool that connects gaming communities, players and administrators through Discord and the EmberForge App.</p>
+            <a href="ember-nexus.html">Learn about Nexus &rarr;</a>
+          </article>
+          <div class="product-list" aria-label="Other product priorities">
+            <div class="product"><strong>EmberForge App</strong><span>Planned development</span></div>
+            <div class="product"><strong>Ember Vault</strong><span>Beta &amp; maintenance</span></div>
+            <div class="product"><strong>Ember Relay</strong><span>Maintenance</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="roadmap" class="section" aria-labelledby="roadmap-title">
+      <div class="wrap">
+        <h2 id="roadmap-title">Our 2027 roadmap</h2>
+        <p class="intro">Four stages, from the first Nexus foundation to a wider beta shaped by real community feedback.</p>
+        <ol class="quarters">
+          <li class="quarter"><div class="label">Q1 &middot; January–March</div><h3>Forge the Foundation</h3><p>Build the core of Ember Nexus and its initial ARK and Discord integrations.</p><ul><li>Game server and cluster registration</li><li>Online/offline status and player counts</li><li>Discord status messages and outage alerts</li></ul></li>
+          <li class="quarter"><div class="label">Q2 &middot; April–June</div><h3>Bring Nexus to Life</h3><p>Connect communities through cross-chat and refine Nexus through real-world testing.</p><ul><li>ARK and Discord cross-chat</li><li>Controlled live testing and feedback</li><li>Reliability, documentation and bug fixes</li></ul></li>
+          <li class="quarter"><div class="label">Q3 &middot; July–September</div><h3>Unite the Forge</h3><p>Develop the EmberForge App as a shared, responsive interface for our tools.</p><ul><li>Player-facing information and server status</li><li>Community administration and monitoring</li><li>Role-based access and private team tools</li></ul></li>
+          <li class="quarter"><div class="label">Q4 &middot; October–December</div><h3>Strengthen &amp; Expand</h3><p>Prepare Nexus and the app for wider testing with communities beyond our initial deployment.</p><ul><li>Improved onboarding and documentation</li><li>External beta testing and feedback</li><li>Product refinements and future planning</li></ul></li>
+        </ol>
+        <p class="note">This roadmap describes planned development, not guaranteed release dates. Priorities may change based on testing, community feedback and available development capacity.</p>
+      </div>
+    </section>
+    <section class="section" aria-labelledby="build-with-us">
+      <div class="wrap invite"><div><h2 id="build-with-us">Build with us.</h2><p>Good tools aren't built in isolation. If you manage an ARK community or have ideas about monitoring, cross-chat and community management, we'd love to hear what would make your day a little easier.</p></div><a class="button primary" href="support.html">Get in touch</a></div>
+    </section>
+  </main>
+  <footer><div class="wrap foot"><span>EmberForge HQ &middot; 2027 Development Roadmap</span><a href="index.html">Back to EmberForge HQ</a></div></footer>
+</body>
+</html>
