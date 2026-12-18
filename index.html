@@ -355,7 +355,11 @@
     a:focus-visible{outline:2px solid #00ffff;outline-offset:4px}
     @media(max-width:900px){.hero{grid-template-columns:1fr;min-height:0}.platform-grid{grid-template-columns:1fr}.nav-inner{flex-wrap:wrap;gap:8px;padding:8px 0}.nav-links{flex-wrap:wrap;gap:12px}.nav-links a:not(.nav-cta){display:inline-block}.nav-links .nav-cta{display:none}}
     @media(max-width:620px){.hero h1{font-size:clamp(2.5rem,10vw,3.5rem)}.nav-links a{font-size:.82rem}.forge-visual{min-height:0}.hero{padding:40px 0 60px}}
-  </style>
+  
+/* Keep the roadmap accessible on narrow screens. */
+.nav-links .roadmap-link[aria-current="page"]{color:var(--hot-cyan,var(--cyan-soft,var(--cyan,#20d7f2)))}
+@media(max-width:1100px){.nav-inner{flex-wrap:wrap;gap:8px;padding:8px 0}.nav-links{flex-wrap:wrap;gap:12px}.nav-links a.roadmap-link:not(.nav-cta){display:inline-block}}
+</style>
 </head>
 
 <body>
@@ -367,7 +371,7 @@
       </a>
 
       <div class="nav-links" aria-label="Primary navigation">
-        <a href="/#products">Projects</a>
+        <a href="/#products">Projects</a><a class="roadmap-link" href="/roadmap.html">2027 Roadmap</a>
         <a href="/downloads.html">Downloads</a>
         <a href="/changelog.html">Changelog</a>
         <a href="/creator.html">Meet the Creator</a>
@@ -384,7 +388,7 @@
         <p class="hero-copy">We build practical community software shaped by the problems we’ve actually had to solve ourselves. Useful first. Human always. Slightly unreasonable amounts of tinkering included.</p>
         <div class="hero-actions">
           <a class="btn primary" href="/#products">Explore Projects <span aria-hidden="true">→</span></a>
-          <a class="btn secondary" href="https://discord.gg/WRv4fGv2PG">Join EmberForge HQ</a>
+          <a class="btn secondary" href="/roadmap.html">See the 2027 Roadmap</a>
         </div>
         <div class="microcopy">Built by people who actually have to run communities.</div>
       </div>
@@ -394,11 +398,15 @@
           <div class="spark-line"></div>
           <span class="mini">Built in the Forge</span>
           <strong>Useful tools.<br>Human decisions.</strong>
-          <p>Built, tested, refined, and occasionally argued with. Vault is operational, Relay has a tested internal foundation, and Nexus is moving toward mod-free game server connectivity. Our optional Nexus Agent and shared EmberForge Portal are in development.</p>
+          <p>Built, tested, refined, and occasionally argued with. In 2027, Ember Nexus is our primary development focus. Vault and Relay remain supported, while the shared EmberForge Portal is planned to grow into the EmberForge App.</p>
           <div class="forge-seam" aria-hidden="true"></div>
           <div class="build-chip"><i></i> Workshop status: actively building</div>
         </div>
       </div>
+    </section>
+
+    <section id="2027-focus" style="padding:24px 0 36px">
+      <div class="shell"><div class="behind reveal"><div><div class="eyebrow">2027 development focus</div><h2>One flagship. Useful tools.</h2><p>We're focusing on Ember Nexus first: ARK monitoring, cross-chat, and real-world testing, followed by an EmberForge App for players and community administrators. Existing products stay supported along the way.</p></div><a class="btn primary" href="/roadmap.html">Explore the roadmap <span aria-hidden="true">→</span></a></div></div>
     </section>
 
     <section id="products">
@@ -415,7 +423,7 @@
           <article class="product-card vault reveal">
             <div class="product-kicker">EmberForge Product 01</div>
             <h3 class="product-name">Ember Vault</h3>
-            <div class="status-pill"><i></i>Operational · active development · beta preparation</div>
+            <div class="status-pill"><i></i>Operational beta · maintenance</div>
             <p class="product-desc">A configurable Discord economy platform with guild-isolated wallets, transactions, shops, reward categories, vouchers, role income, delegated management, and per-server settings. Now running independently with monitored services, automatic recovery, and restore-tested application backups.</p>
 
             <div class="tag-row" aria-label="Ember Vault highlights">
@@ -447,8 +455,8 @@
           <article class="product-card nexus reveal">
             <div class="product-kicker">EmberForge Product 02</div>
             <h3 class="product-name">Ember Nexus</h3>
-            <div class="status-pill"><i></i>Existing foundation · mod-free development planned</div>
-            <p class="product-desc">The connection layer around game communities. Our RCON-first approach starts with ARK, with planned cross-chat, monitoring, remote administration and community insights. No mandatory ARK mod or DevKit. Free access is planned for up to 10 individual game servers.</p>
+            <div class="status-pill"><i></i>2027 flagship · pre-production</div>
+            <p class="product-desc">Our flagship development project for 2027. Nexus starts with ARK server status, player counts, Discord alerts and cross-chat. A mod-free, RCON-first connection approach is planned; compatibility will be tested before release. Free access is planned for up to 10 individual game servers.</p>
 
             <div class="tag-row" aria-label="Ember Nexus highlights">
               <span class="tag">ARK-first</span>
@@ -477,7 +485,7 @@
           <article class="product-card relay reveal">
             <div class="product-kicker">EmberForge Product 03</div>
             <h3 class="product-name">Ember Relay</h3>
-            <div class="status-pill"><i></i>Internal foundation tested · in development</div>
+            <div class="status-pill"><i></i>Internal pilot · maintenance</div>
             <p class="product-desc">A lightweight coordination tool for community teams. Relay helps staff share availability, find overlap, submit schedules, and keep recurring reminders from becoming somebody's weekly spreadsheet ritual.</p>
 
             <div class="tag-row" aria-label="Ember Relay highlights">
@@ -511,7 +519,7 @@
         <div class="section-head"><div><div class="eyebrow">More from the workshop</div><h2>Tools around the tools.</h2></div><p>Two complementary projects in development. Follow their progress as we build, test and refine them.</p></div>
         <div class="platform-grid">
           <article class="product-card nexus"><div class="product-kicker">Optional infrastructure companion</div><h3 class="product-name">Ember Nexus Agent</h3><div class="status-pill"><i></i>Planned · paid subscription</div><p class="product-desc">Advanced host management for Windows and Linux: hardware and process monitoring, recovery, backups, updates and maintenance. One subscription is planned to unlock all supported Agent features. Installers will be available from EmberForge HQ when released.</p><a class="btn nexus-btn" href="/ember-nexus-agent.html">Explore the Agent</a></article>
-          <article class="product-card relay"><div class="product-kicker">Shared product interface</div><h3 class="product-name">EmberForge Portal</h3><div class="status-pill"><i></i>Development prototype · not released</div><p class="product-desc">One place to manage EmberForge tools. The Portal begins with a read-only Vault development integration, with community dashboards and additional product integrations planned.</p><a class="btn relay-btn" href="/emberforge-portal.html">Explore Portal</a></article>
+          <article class="product-card relay"><div class="product-kicker">Shared product interface</div><h3 class="product-name">EmberForge Portal</h3><div class="status-pill"><i></i>Development prototype · app foundation</div><p class="product-desc">One place to manage EmberForge tools. The Portal has a development integration with Vault and is the planned foundation for a unified EmberForge App with player, community administrator, and private founder experiences.</p><a class="btn relay-btn" href="/emberforge-portal.html">Explore Portal</a></article>
         </div>
         <div class="hero-actions"><a class="btn secondary" href="/downloads.html">Downloads</a><a class="btn secondary" href="/changelog.html">Development changelog</a></div>
       </div>
@@ -586,7 +594,7 @@
 
       <div class="footer-column">
         <h3>Forge</h3>
-        <a href="/#products">Projects</a>
+        <a href="/#products">Projects</a><a href="/roadmap.html">2027 Roadmap</a>
         <a href="/#why">How we build</a>
         <a href="/creator.html">Meet the Creator</a>
         <a href="/#behind">Behind the Forge</a>
