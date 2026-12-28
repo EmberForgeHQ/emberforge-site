@@ -282,10 +282,11 @@ h3{font-size:1.45rem}
     <div>
       <div class="product-kicker">EmberForge Product 02</div>
       <h1>Meet <span>Ember Nexus.</span></h1>
-      <p class="lead">Our flagship development project for 2027. Nexus starts with ARK server connectivity, monitoring and cross-chat with Discord. Automation, safe remote controls and community insights remain planned for later development.</p>
-      <div class="status-pill"><span class="status-dot"></span>2027 flagship · pre-production · mod-free testing planned</div>
+      <p class="lead">Cross-chat and live server status for ARK communities, right inside Discord. Nexus is now in live testing with a real community on 11 maps. Automation, more remote controls and community insights are planned for later.</p>
+      <div class="status-pill"><span class="status-dot"></span>In live testing · mod-free · not released yet</div>
       <div class="product-actions">
-        <a class="btn primary" href="#plans">Explore Nexus ARK</a>
+        <a class="btn primary" href="#today">See what works today</a>
+        <a class="btn secondary" href="#plans">Planned pricing</a>
         <a class="btn secondary" href="#architecture">How it works</a>
         <a class="btn secondary" href="/roadmap.html">2027 Roadmap</a>
       </div>
@@ -346,6 +347,20 @@ h3{font-size:1.45rem}
         <h3>One brain. Multiple interfaces.</h3>
         <p>Discord and the future dashboard both talk to the same Nexus Core, so permissions, safety, monitoring, actions, and audit behavior stay consistent everywhere.</p>
       </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="today">
+  <div class="shell">
+    <div class="section-head"><div><div class="eyebrow">Working today</div><h2>Out of the workshop and onto real maps.</h2></div><p>Since December 27, 2026, Nexus has been in live testing with an ARK community, connected to all 11 of its maps. No mod or Agent is installed. Here is what is built so far.</p></div>
+    <div class="feature-grid">
+      <article class="feature-card card"><span class="num">LIVE / CROSS-CHAT</span><h3>One conversation across the cluster.</h3><p>Chat travels from map to map, from ARK to Discord, and back again. It stays on unless someone with the right role turns it off with <strong>/crosschat</strong>.</p></article>
+      <article class="feature-card card"><span class="num">LIVE / STATUS POST</span><h3>Players can see what is up.</h3><p>One Discord post shows whether each map is online and how many players are on it. Nexus updates that same post about every five minutes.</p></article>
+      <article class="feature-card card"><span class="num">LIVE / SETUP</span><h3>Your roles, your rules.</h3><p>With <strong>/setup</strong>, each Discord chooses who can broadcast, who can switch cross-chat, and where the status post lives.</p></article>
+      <article class="feature-card card"><span class="num">IN TESTING / BROADCAST</span><h3>Tell one map, or all of them.</h3><p>Admins can use <strong>/broadcast</strong> to send an in-game message to a single map or a whole cluster.</p></article>
+      <article class="feature-card card"><span class="num">LIVE / STATUS CHECK</span><h3>Ask any time.</h3><p><strong>/status</strong> gives a quick answer in Discord: one line per map, with its player count.</p></article>
+      <article class="feature-card card"><span class="num">IN DEVELOPMENT / MINECRAFT</span><h3>The next door to open.</h3><p>We have started work on bringing Minecraft Bedrock chat into Nexus. It is not available yet.</p></article>
     </div>
   </div>
 </section>
@@ -545,9 +560,9 @@ h3{font-size:1.45rem}
     <div class="section-head">
       <div>
         <div class="eyebrow">Where it stands</div>
-        <h2>The foundation exists. Next comes a careful audit and mod-free testing.</h2>
+        <h2>It works on real maps. Next, it has to prove it can stay up.</h2>
       </div>
-      <p>Nexus is still pre-production, but it is no longer an undefined concept. The existing architectural foundation guides our MVP: first validate the mod-free connection and monitoring, then cross-chat and controlled community testing. The EmberForge App follows as a shared dashboard for players, administrators and our team.</p>
+      <p>Nexus is still pre-production, but the mod-free connection, status and cross-chat are now running with a live community. Longer reliability testing comes next, then outage alerts and wider testing. The EmberForge App follows as a shared dashboard for players, administrators and our team.</p>
     </div>
 
     <div class="roadmap">
@@ -555,8 +570,9 @@ h3{font-size:1.45rem}
       <div class="phase"><b>LOCKED</b><div><h3>Core Architecture</h3><p>Core components, Agent ↔ Core protocol, event flow, action lifecycle, storage boundaries, and database shape.</p></div></div>
       <div class="phase"><b>LOCKED</b><div><h3>Security &amp; Reliability</h3><p>Trust boundaries, permissions, entitlement separation, failure recovery, monitoring, incidents, and automation safeguards.</p></div></div>
       <div class="phase"><b>LOCKED</b><div><h3>Interfaces</h3><p>Discord integration and the API/dashboard boundary are designed around one authoritative Nexus Core.</p></div></div>
-      <div class="phase"><b>NEXT</b><div><h3>MVP Sequencing</h3><p>Audit existing code and schema, then validate RCON connectivity, server status, player lists and supported chat/logging on isolated ASA servers before deploying to approved live environments.</p></div></div>
-      <div class="phase"><b>LATER</b><div><h3>Beyond ARK</h3><p>ARK is the first game adapter. Additional games and the optional Agent follow after the core proves itself.</p></div></div>
+      <div class="phase"><b>TESTING</b><div><h3>Live Community Testing</h3><p>Nexus is connected to all 11 maps of one ARK community, with server status, player counts and cross-chat in testing.</p></div></div>
+      <div class="phase"><b>NEXT</b><div><h3>Reliability &amp; Alerts</h3><p>Longer test runs, live broadcast testing and Discord outage alerts.</p></div></div>
+      <div class="phase"><b>LATER</b><div><h3>Beyond ARK</h3><p>ARK is the first game adapter. Early work on Minecraft Bedrock chat has started. Other games and the optional Agent follow after the core proves itself.</p></div></div>
     </div>
 
     <p class="planning-note"><strong>Pre-production notice:</strong> Nexus ARK is not released software yet. The product boundaries and architecture described here are the current locked direction, while implementation details, release timing, and provider compatibility may change during development.</p>
