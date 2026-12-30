@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#090D14">
-<title>Ember Nexus | EmberForge</title>
-<meta name="description" content="Ember Nexus is EmberForge's connection layer for game communities. Nexus ARK begins with free ARK cross-chat and expands through monitoring, automation, safe RCON tools, and insights.">
+<title>Ember Chorus | EmberForge</title>
+<meta name="description" content="Ember Chorus is EmberForge's connection layer for game communities. Chorus ARK begins with free ARK cross-chat and expands through monitoring, automation, safe RCON tools, and insights.">
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&family=Manrope:wght@400;500;600;700;800&display=swap');
 
@@ -115,8 +115,8 @@ h3{font-size:1.45rem}
 }
 .status-dot{width:7px;height:7px;border-radius:50%;background:var(--cyan-soft);box-shadow:0 0 10px rgba(36,215,232,.65)}
 
-.nexus-shell{padding:28px;min-height:440px;overflow:hidden}
-.nexus-shell::before{
+.chorus-shell{padding:28px;min-height:440px;overflow:hidden}
+.chorus-shell::before{
   content:"";position:absolute;inset:0;pointer-events:none;
   background:
     radial-gradient(circle at 20% 16%,rgba(36,215,232,.12),transparent 16rem),
@@ -250,7 +250,7 @@ h3{font-size:1.45rem}
   .shell{width:min(100% - 26px,var(--max))}
   .nav-inner{min-height:70px}.brand-mark{width:46px;height:46px}.nav-cta{display:none}
   .section{padding:72px 0}.footer-grid{grid-template-columns:1fr}.footer-bottom{flex-direction:column}
-  .product-hero{padding-top:56px}.nexus-shell{padding:20px}.product-actions .btn{width:100%}
+  .product-hero{padding-top:56px}.chorus-shell{padding:20px}.product-actions .btn{width:100%}
 }
 
 /* Keep the roadmap accessible on narrow screens. */
@@ -281,8 +281,8 @@ h3{font-size:1.45rem}
   <div class="shell product-hero-grid">
     <div>
       <div class="product-kicker">EmberForge Product 02</div>
-      <h1>Meet <span>Ember Nexus.</span></h1>
-      <p class="lead">Cross-chat and live server status for ARK communities, right inside Discord. Nexus is now in live testing with a real community on 11 maps. Automation, more remote controls and community insights are planned for later.</p>
+      <h1>Meet <span>Ember Chorus.</span></h1>
+      <p class="lead">Cross-chat and live server status for ARK communities, right inside Discord. Chorus is now in live testing with a real community on 11 maps. Automation, more remote controls and community insights are planned for later.</p>
       <div class="status-pill"><span class="status-dot"></span>In live testing · mod-free · not released yet</div>
       <div class="product-actions">
         <a class="btn primary" href="#today">See what works today</a>
@@ -292,15 +292,15 @@ h3{font-size:1.45rem}
       </div>
     </div>
 
-    <div class="nexus-shell card" aria-label="Nexus ARK connection architecture">
+    <div class="chorus-shell card" aria-label="Chorus ARK connection architecture">
       <div class="network">
         <div class="node n1">ARK Server A</div>
         <div class="node n2">ARK Server B</div>
         <div class="node n3">ARK Server C</div>
-        <div class="node n4">Nexus Agent</div>
+        <div class="node n4">Chorus Agent</div>
         <div class="node n5">Discord</div>
         <div class="node n6">Dashboard</div>
-        <div class="core"><div><span>Ember</span>Nexus</div></div>
+        <div class="core"><div><span>Ember</span>Chorus</div></div>
       </div>
     </div>
   </div>
@@ -310,10 +310,10 @@ h3{font-size:1.45rem}
   <div class="shell">
     <div class="section-head">
       <div>
-        <div class="eyebrow">Why Nexus exists</div>
+        <div class="eyebrow">Why Chorus exists</div>
         <h2>ARK is the foundation. Connections are the product.</h2>
       </div>
-      <p>Nexus started with a simple problem: reliable cross-chat should not require a community to hand over its entire server operation. Instead of rebuilding deep in-game administration, Nexus focuses on the infrastructure around ARK: message routing, Discord integration, monitoring, automation, safe remote actions, and the systems that help clusters stay connected.</p>
+      <p>Chorus started with a simple problem: reliable cross-chat should not require a community to hand over its entire server operation. Instead of rebuilding deep in-game administration, Chorus focuses on the infrastructure around ARK: message routing, Discord integration, monitoring, automation, safe remote actions, and the systems that help clusters stay connected.</p>
     </div>
 
     <div class="feature-grid">
@@ -345,7 +345,7 @@ h3{font-size:1.45rem}
       <article class="feature-card card">
         <span class="num">06 / MANY DOORS</span>
         <h3>One brain. Multiple interfaces.</h3>
-        <p>Discord and the future dashboard both talk to the same Nexus Core, so permissions, safety, monitoring, actions, and audit behavior stay consistent everywhere.</p>
+        <p>Discord and the future dashboard both talk to the same Chorus Core, so permissions, safety, monitoring, actions, and audit behavior stay consistent everywhere.</p>
       </article>
     </div>
   </div>
@@ -353,14 +353,14 @@ h3{font-size:1.45rem}
 
 <section class="section" id="today">
   <div class="shell">
-    <div class="section-head"><div><div class="eyebrow">Working today</div><h2>Out of the workshop and onto real maps.</h2></div><p>Since December 27, 2026, Nexus has been in live testing with an ARK community, connected to all 11 of its maps. No mod or Agent is installed. Here is what is built so far.</p></div>
+    <div class="section-head"><div><div class="eyebrow">Working today</div><h2>Out of the workshop and onto real maps.</h2></div><p>Since December 27, 2026, Chorus has been in live testing with an ARK community, connected to all 11 of its maps. No mod or Agent is installed. Here is what is built so far.</p></div>
     <div class="feature-grid">
       <article class="feature-card card"><span class="num">LIVE / CROSS-CHAT</span><h3>One conversation across the cluster.</h3><p>Chat travels from map to map, from ARK to Discord, and back again. It stays on unless someone with the right role turns it off with <strong>/crosschat</strong>.</p></article>
-      <article class="feature-card card"><span class="num">LIVE / STATUS POST</span><h3>Players can see what is up.</h3><p>One Discord post shows whether each map is online and how many players are on it. Nexus updates that same post about every five minutes.</p></article>
+      <article class="feature-card card"><span class="num">LIVE / STATUS POST</span><h3>Players can see what is up.</h3><p>One Discord post shows whether each map is online and how many players are on it. Chorus updates that same post about every five minutes.</p></article>
       <article class="feature-card card"><span class="num">LIVE / SETUP</span><h3>Your roles, your rules.</h3><p>With <strong>/setup</strong>, each Discord chooses who can broadcast, who can switch cross-chat, and where the status post lives.</p></article>
       <article class="feature-card card"><span class="num">IN TESTING / BROADCAST</span><h3>Tell one map, or all of them.</h3><p>Admins can use <strong>/broadcast</strong> to send an in-game message to a single map or a whole cluster.</p></article>
       <article class="feature-card card"><span class="num">LIVE / STATUS CHECK</span><h3>Ask any time.</h3><p><strong>/status</strong> gives a quick answer in Discord: one line per map, with its player count.</p></article>
-      <article class="feature-card card"><span class="num">IN DEVELOPMENT / MINECRAFT</span><h3>The next door to open.</h3><p>We have started work on bringing Minecraft Bedrock chat into Nexus. It is not available yet.</p></article>
+      <article class="feature-card card"><span class="num">IN DEVELOPMENT / MINECRAFT</span><h3>The next door to open.</h3><p>We have started work on bringing Minecraft Bedrock chat into Chorus. It is not available yet.</p></article>
     </div>
   </div>
 </section>
@@ -369,7 +369,7 @@ h3{font-size:1.45rem}
   <div class="shell">
     <div class="section-head">
       <div>
-        <div class="eyebrow">Nexus ARK plans</div>
+        <div class="eyebrow">Chorus ARK plans</div>
         <h2>Free connects your cluster. Premium operates it at scale.</h2>
       </div>
       <p>Proposed launch pricing; subscriptions are not available for purchase yet. Core handles communication. Premium adds operations. RCON adds safe server control. Insights adds community-level analytics.</p>
@@ -379,7 +379,7 @@ h3{font-size:1.45rem}
       <article class="plan-card card featured">
         <div class="plan-top">
           <div>
-            <div class="plan-name">Nexus ARK Core</div>
+            <div class="plan-name">Chorus ARK Core</div>
             <h3>Cross-chat without the paywall maze.</h3>
           </div>
           <div class="plan-price">$0</div>
@@ -400,7 +400,7 @@ h3{font-size:1.45rem}
       <article class="plan-card card">
         <div class="plan-top">
           <div>
-            <div class="plan-name">Nexus ARK Premium</div>
+            <div class="plan-name">Chorus ARK Premium</div>
             <h3>Operate larger communities with more control.</h3>
           </div>
           <div class="plan-price">$4.99 <small>/ month</small></div>
@@ -467,22 +467,22 @@ h3{font-size:1.45rem}
   </div>
 </section>
 
-<section class="section"><div class="shell"><div class="section-head"><div><div class="eyebrow">From the Forge</div><h2>No DevKit required.</h2></div><p>Nexus is designed around external RCON connections and supported server data, with ARK as the first game adapter. Capabilities are subject to testing.</p></div><div class="feature-grid"><article class="feature-card card"><h3>Direct RCON</h3><p>Core is intended to work without installing a mod or Agent. Basic monitoring and cross-chat come first.</p></article><article class="feature-card card"><h3>Optional paid Agent</h3><p>A separate subscription unlocks every supported Agent capability. <a href="/ember-nexus-agent.html">Explore the Agent</a>.</p></article><article class="feature-card card"><h3>Clear licensing</h3><p>Free supports 10 individual game servers and one device; Premium supports five devices with optional two-device packs. Device enforcement for direct RCON is still being designed.</p></article><article class="feature-card card"><h3>Privacy and independence</h3><p>Community-level insights, scoped permissions and an independently maintained codebase. No mandatory third-party management software.</p></article></div></div></section>
+<section class="section"><div class="shell"><div class="section-head"><div><div class="eyebrow">From the Forge</div><h2>No DevKit required.</h2></div><p>Chorus is designed around external RCON connections and supported server data, with ARK as the first game adapter. Capabilities are subject to testing.</p></div><div class="feature-grid"><article class="feature-card card"><h3>Direct RCON</h3><p>Core is intended to work without installing a mod or Agent. Basic monitoring and cross-chat come first.</p></article><article class="feature-card card"><h3>Optional paid Agent</h3><p>A separate subscription unlocks every supported Agent capability. <a href="/ember-chorus-agent.html">Explore the Agent</a>.</p></article><article class="feature-card card"><h3>Clear licensing</h3><p>Free supports 10 individual game servers and one device; Premium supports five devices with optional two-device packs. Device enforcement for direct RCON is still being designed.</p></article><article class="feature-card card"><h3>Privacy and independence</h3><p>Community-level insights, scoped permissions and an independently maintained codebase. No mandatory third-party management software.</p></article></div></div></section>
 <section class="section" id="architecture">
   <div class="shell architecture">
     <div>
       <div class="eyebrow">Architecture</div>
-      <h2>One Nexus Core. Many ways in and out.</h2>
-      <p class="lead">Nexus separates what a community bought, what a connection can currently do, and what a person is allowed to do. Discord, the dashboard, Agents, and RCON remain distinct boundaries around one authoritative Core.</p>
+      <h2>One Chorus Core. Many ways in and out.</h2>
+      <p class="lead">Chorus separates what a community bought, what a connection can currently do, and what a person is allowed to do. Discord, the dashboard, Agents, and RCON remain distinct boundaries around one authoritative Core.</p>
     </div>
 
     <div class="arch-panel card">
       <div class="stack">
-        <div class="stack-row"><strong>Discord + Dashboard</strong><span>Present state, accept requests, and translate humans into Nexus actions.</span></div>
+        <div class="stack-row"><strong>Discord + Dashboard</strong><span>Present state, accept requests, and translate humans into Chorus actions.</span></div>
         <div class="stack-row"><strong>API Boundary</strong><span>Authenticates requests, validates input, establishes actor context, and invokes Core.</span></div>
-        <div class="stack-row"><strong>Nexus Core</strong><span>Routing, permissions, entitlements, server registry, monitoring, automation, and action dispatch.</span></div>
+        <div class="stack-row"><strong>Chorus Core</strong><span>Routing, permissions, entitlements, server registry, monitoring, automation, and action dispatch.</span></div>
         <div class="stack-row"><strong>Agent / Direct RCON</strong><span>Connects outward, reports capabilities, observes ARK locally, and executes only supported actions.</span></div>
-        <div class="stack-row"><strong>ARK Servers</strong><span>The game remains the destination. Nexus manages the connections around it.</span></div>
+        <div class="stack-row"><strong>ARK Servers</strong><span>The game remains the destination. Chorus manages the connections around it.</span></div>
       </div>
     </div>
   </div>
@@ -495,7 +495,7 @@ h3{font-size:1.45rem}
         <div class="eyebrow">Security &amp; trust</div>
         <h2>Trust identity narrowly. Authorize centrally.</h2>
       </div>
-      <p>Nexus is designed around explicit boundaries. Agents do not get billing authority. Discord roles do not become permissions by magic. RCON does not become a raw command tunnel. Every layer gets only the authority it needs to do its actual job.</p>
+      <p>Chorus is designed around explicit boundaries. Agents do not get billing authority. Discord roles do not become permissions by magic. RCON does not become a raw command tunnel. Every layer gets only the authority it needs to do its actual job.</p>
     </div>
 
     <div class="principles">
@@ -521,7 +521,7 @@ h3{font-size:1.45rem}
       </article>
     </div>
 
-    <div class="callout"><strong>Agent rule:</strong> the Agent observes locally, executes narrowly, and decides almost nothing. Nexus Core remains the brain.</div>
+    <div class="callout"><strong>Agent rule:</strong> the Agent observes locally, executes narrowly, and decides almost nothing. Chorus Core remains the brain.</div>
   </div>
 </section>
 
@@ -532,19 +532,19 @@ h3{font-size:1.45rem}
         <div class="eyebrow">Monitoring &amp; automation</div>
         <h2>React to the real state, not the first noisy blip.</h2>
       </div>
-      <p>Nexus monitoring is built around connection and capability health, with sustained-failure thresholds, incident lifecycles, recovery awareness, planned downtime, and flapping protection. Automation sits above that health model and re-checks reality before it acts.</p>
+      <p>Chorus monitoring is built around connection and capability health, with sustained-failure thresholds, incident lifecycles, recovery awareness, planned downtime, and flapping protection. Automation sits above that health model and re-checks reality before it acts.</p>
     </div>
 
     <div class="feature-grid">
       <article class="feature-card card">
         <span class="num">CONNECTED</span>
         <h3>Expected capabilities are healthy.</h3>
-        <p>The configured connection path is available and the functions Nexus expects for that server are working.</p>
+        <p>The configured connection path is available and the functions Chorus expects for that server are working.</p>
       </article>
       <article class="feature-card card">
         <span class="num">DEGRADED</span>
         <h3>Keep using what still works.</h3>
-        <p>If logs remain available but RCON drops, Nexus can continue the healthy capability instead of declaring the entire server dead.</p>
+        <p>If logs remain available but RCON drops, Chorus can continue the healthy capability instead of declaring the entire server dead.</p>
       </article>
       <article class="feature-card card">
         <span class="num">DISCONNECTED</span>
@@ -562,20 +562,20 @@ h3{font-size:1.45rem}
         <div class="eyebrow">Where it stands</div>
         <h2>It works on real maps. Next, it has to prove it can stay up.</h2>
       </div>
-      <p>Nexus is still pre-production, but the mod-free connection, status and cross-chat are now running with a live community. Longer reliability testing comes next, then outage alerts and wider testing. The EmberForge App follows as a shared dashboard for players, administrators and our team.</p>
+      <p>Chorus is still pre-production, but the mod-free connection, status and cross-chat are now running with a live community. Longer reliability testing comes next, then outage alerts and wider testing. The EmberForge App follows as a shared dashboard for players, administrators and our team.</p>
     </div>
 
     <div class="roadmap">
       <div class="phase"><b>LOCKED</b><div><h3>Product Foundation</h3><p>ARK-first identity, Free/Premium boundaries, pricing, command philosophy, and connection methods.</p></div></div>
       <div class="phase"><b>LOCKED</b><div><h3>Core Architecture</h3><p>Core components, Agent ↔ Core protocol, event flow, action lifecycle, storage boundaries, and database shape.</p></div></div>
       <div class="phase"><b>LOCKED</b><div><h3>Security &amp; Reliability</h3><p>Trust boundaries, permissions, entitlement separation, failure recovery, monitoring, incidents, and automation safeguards.</p></div></div>
-      <div class="phase"><b>LOCKED</b><div><h3>Interfaces</h3><p>Discord integration and the API/dashboard boundary are designed around one authoritative Nexus Core.</p></div></div>
-      <div class="phase"><b>TESTING</b><div><h3>Live Community Testing</h3><p>Nexus is connected to all 11 maps of one ARK community, with server status, player counts and cross-chat in testing.</p></div></div>
+      <div class="phase"><b>LOCKED</b><div><h3>Interfaces</h3><p>Discord integration and the API/dashboard boundary are designed around one authoritative Chorus Core.</p></div></div>
+      <div class="phase"><b>TESTING</b><div><h3>Live Community Testing</h3><p>Chorus is connected to all 11 maps of one ARK community, with server status, player counts and cross-chat in testing.</p></div></div>
       <div class="phase"><b>NEXT</b><div><h3>Reliability &amp; Alerts</h3><p>Longer test runs, live broadcast testing and Discord outage alerts.</p></div></div>
       <div class="phase"><b>LATER</b><div><h3>Beyond ARK</h3><p>ARK is the first game adapter. Early work on Minecraft Bedrock chat has started. Other games and the optional Agent follow after the core proves itself.</p></div></div>
     </div>
 
-    <p class="planning-note"><strong>Pre-production notice:</strong> Nexus ARK is not released software yet. The product boundaries and architecture described here are the current locked direction, while implementation details, release timing, and provider compatibility may change during development.</p>
+    <p class="planning-note"><strong>Pre-production notice:</strong> Chorus ARK is not released software yet. The product boundaries and architecture described here are the current locked direction, while implementation details, release timing, and provider compatibility may change during development.</p>
   </div>
 </section>
 
@@ -583,9 +583,9 @@ h3{font-size:1.45rem}
   <div class="shell">
     <div class="eyebrow">One brick at a time</div>
     <h2>Connect the cluster. Build outward from there.</h2>
-    <p class="lead">Nexus ARK starts with reliable server connectivity, monitoring and cross-chat. We're testing these foundations before building outward into more advanced tools.</p>
+    <p class="lead">Chorus ARK starts with reliable server connectivity, monitoring and cross-chat. We're testing these foundations before building outward into more advanced tools.</p>
     <div class="product-actions">
-      <a class="btn primary" href="https://discord.gg/WRv4fGv2PG">Follow Nexus progress</a>
+      <a class="btn primary" href="https://discord.gg/WRv4fGv2PG">Follow Chorus progress</a>
       <a class="btn secondary" href="/roadmap.html">See the 2027 Roadmap</a>
       <a class="btn secondary" href="/">Back to EmberForge</a>
     </div>
@@ -609,8 +609,8 @@ h3{font-size:1.45rem}
     <div class="footer-column">
       <h3>Products</h3>
       <a href="/ember-vault.html">Ember Vault</a>
-      <a href="/ember-nexus.html">Ember Nexus</a>
-      <a href="/ember-relay.html">Ember Relay</a><a href="/ember-nexus-agent.html">Nexus Agent</a><a href="/emberforge-portal.html">Portal</a>
+      <a href="/ember-chorus.html">Ember Chorus</a>
+      <a href="/ember-relay.html">Ember Relay</a><a href="/ember-chorus-agent.html">Chorus Agent</a><a href="/emberforge-portal.html">Portal</a>
     </div>
     <div class="footer-column">
       <h3>Help</h3>
